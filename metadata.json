@@ -1,0 +1,6 @@
+{
+  "name": "Ganesha Auto Cars — Showroom & Personal Sales Jakarta",
+  "description": "Etalase resmi unit mobil pilihan, simulasi cicilan kredit, galeri serah terima pelanggan, dan booking test drive bersama tim sales Ganesha Auto Cars di WTC Mangga Dua, Jakarta Utara.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
